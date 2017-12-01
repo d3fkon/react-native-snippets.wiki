@@ -6,10 +6,13 @@ Centralized navbar for any project.
 
 ### Prop List
 
->> title: String
->> left: Object 
->> right: Object
->> theme: Object
+> title: String
+
+> left: Object 
+
+> right: Object
+
+> theme: Object
 
 ```
 left: {
