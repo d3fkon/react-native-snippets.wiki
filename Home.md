@@ -4,12 +4,12 @@ Centralized navbar for any project.
 
 > `<StatusBar translucent backgroundColor="rgba(0,0,0,0.33)" />`  is mandatory for this.
 
-Prop List
+### Prop List
 
-> title: String
-> left: Object 
-> right: Object
-> theme: Object
+>> title: String
+>> left: Object 
+>> right: Object
+>> theme: Object
 
 ```
 left: {
